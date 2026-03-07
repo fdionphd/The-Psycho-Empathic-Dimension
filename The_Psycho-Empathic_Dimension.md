@@ -3,7 +3,7 @@
 Thesis Research Draft
 
 **Date:** 2025-04-16
-**Author:** F. Dion, Ph.D.
+**Author:** Dion Fryson, Ph.D.
 **ORCID:** https://orcid.org/0009-0008-2558-4897
 **DOI:** 10.5281/zenodo.18398497
 **Subject:** Consciousness Studies
@@ -229,4 +229,4 @@ This work positions the Psycho-Empathic Dimension as the critical "Fourth Dimens
 ***
 
 **Formal Citation:**
-F. Dion, Ph.D. (2025). *The Psycho-Empathic Dimension*. TUOS Press. https://doi.org/10.5281/zenodo.18398497. (ORCID: 0009-0008-2558-4897)
+Dion Fryson, Ph.D. (2025). *The Psycho-Empathic Dimension*. TUOS Press. https://doi.org/10.5281/zenodo.18398497. (ORCID: 0009-0008-2558-4897)
